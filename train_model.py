@@ -106,7 +106,6 @@ model.fit(
 os.makedirs("model", exist_ok=True)
 
 model.save("model/translator.keras")
-
 with open("model/eng_tokenizer.pkl", "wb") as f:
     pickle.dump(eng_tokenizer, f)
 
